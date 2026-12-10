@@ -1,0 +1,57 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>收盤復盤 2026-12-10</title><style>
+:root{--bg:#f3f5fa;--card:#fff;--ink:#1d2433;--mute:#6b7385;--line:#e4e7ec;--up:#e0352b;--down:#14a05a;--acc:#4f6bff;--acc2:#a35bff;--soft:#eef1ff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1218;--card:#181d26;--ink:#e6e9ef;--mute:#9aa3b5;--line:#283040;--up:#ff6b5e;--down:#4cc27a;--acc:#7c9bff;--acc2:#c38bff;--soft:#1f2636}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif}
+main{max-width:860px;margin:0 auto;padding:0 14px 40px}
+.hero{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;border-radius:0 0 22px 22px;padding:18px 18px 22px;margin:0 -14px 14px;box-shadow:0 8px 24px rgba(79,107,255,.25)}
+.hero a{color:#fff;opacity:.85;font-size:13px;text-decoration:none}.hero h1{margin:6px 0 4px;font-size:22px}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.22);font-size:13px;margin:4px 6px 0 0}
+.pill.bear{background:#14a05a;color:#fff}.pill.bull{background:#e0352b;color:#fff}
+h2{font-size:18px;margin:26px 0 10px;display:flex;align-items:center;gap:8px}h2 .count{font-size:12px;color:var(--mute);font-weight:400}
+h4{margin:16px 0 6px;font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:10px 0}
+.mute{color:var(--mute);font-size:13px}.tag{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--soft);font-size:12px;margin:2px 4px 2px 0}
+.bull{color:var(--up)}.bear{color:var(--down)}.warn{color:#c27600}
+details.stock{background:var(--card);border:1px solid var(--line);border-radius:16px;margin:10px 0;overflow:hidden;transition:box-shadow .2s,transform .2s;animation:rise .45s both}
+details.stock:hover{box-shadow:0 6px 20px rgba(0,0,0,.08);transform:translateY(-1px)}
+details.stock[open]{box-shadow:0 8px 26px rgba(79,107,255,.18)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px}
+summary::-webkit-details-marker{display:none}
+.ring{--v:50;--c:var(--acc);flex:0 0 54px;height:54px;border-radius:50%;display:grid;place-items:center;
+ background:conic-gradient(var(--c) calc(var(--v)*1%),var(--line) 0)}
+.ring b{width:42px;height:42px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-size:15px}
+.who{flex:1;min-width:0}.who .nm{font-size:17px;font-weight:600}.who .id{color:var(--mute);font-size:13px;margin-left:6px}
+.who .sub{color:var(--mute);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lvl{font-size:12px;padding:2px 9px;border-radius:999px;color:#fff;background:var(--mute)}.lvl.高{background:#e0352b}.lvl.中{background:#f08c00}.lvl.低{background:#8a94a6}
+.chev{color:var(--mute);transition:transform .2s}details[open] .chev{transform:rotate(90deg)}
+.body{padding:0 14px 14px;border-top:1px dashed var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}
+th,td{border-bottom:1px solid var(--line);padding:6px;text-align:left;white-space:nowrap}th{color:var(--mute);font-weight:500}
+.scroll{overflow-x:auto}.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:12px 0}
+.plan div{background:var(--soft);border-radius:10px;padding:8px 10px}.plan b{display:block;font-size:18px}
+.bars{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px 14px;margin:6px 0}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));animation:grow .8s ease-out both}
+@keyframes grow{from{width:0!important}}
+.newsbox{background:var(--soft);border-radius:12px;padding:10px 12px;margin:6px 0}
+.news{list-style:none;padding:0;margin:6px 0}.news li{padding:8px 0;border-bottom:1px solid var(--line)}.news li:last-child{border:0}
+.news a{color:var(--ink);text-decoration:none;font-weight:500}.news a:hover{color:var(--acc)}
+.news .sm{color:var(--mute);font-size:13px;margin-top:2px}
+details.more{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0}
+details.more>summary{font-weight:600}details.more>.body{border-top:1px dashed var(--line);padding-top:8px}
+details.sub{margin:8px 0}details.sub>summary{padding:6px 0;color:var(--acc);font-size:14px}
+.empty{text-align:center;padding:18px;color:var(--mute)}
+ul{padding-left:20px;margin:6px 0}a{color:var(--acc)}
+
+.ok{color:var(--up);font-weight:600}.ng{color:var(--down);font-weight:600}
+.ev{list-style:none;padding:0;margin:6px 0}.ev li{padding:4px 0 4px 18px;position:relative}
+.ev li:before{content:"";position:absolute;left:4px;top:12px;width:7px;height:7px;border-radius:50%;background:var(--acc)}
+td.hit{background:rgba(79,107,255,.10)}
+</style></head><body><main>
+<div class="hero"><a href="index.html">← 所有日期</a><h1>收盤復盤 12/10</h1><span class="pill">前一日名單 3 檔</span><span class="pill">今天出場 0</span><span class="pill">還在追蹤 0</span>
+<div style="font-size:13px;opacity:.9;margin-top:6px">近 45 天已出場 1 筆：勝率 0%、平均 -5.1%、最好 -5.1%、最差 -5.1%</div>
+</div>
+<h2>🆕 前一日名單（12/08 推薦）</h2><details class="stock" open><summary><div class="ring" style="--v:51;--c:#14a05a"><b style='font-size:12px'>-5.1%</b></div><div class="who"><span class="nm">技嘉</span><span class="id">2376</span><div class="sub">12/08 推薦・錯殺・停損出場</div></div><span class="chev">›</span></summary><div class="body"><div class="mute">計畫：進場上緣 251.5・停損 235.5・目標 269・最長 10 天　<a href="2026-12-08.html#s2376">當天分析 →</a></div><div class="plan"><div><span class="mute">進場</span><b>246</b><span class="mute">12-09</span></div><div><span class="mute">出場</span><b>235.5</b></div><div><span class="mute">報酬（已扣成本）</span><b class="bear">-5.05%</b></div><div><span class="mute">持有</span><b>2 天</b></div></div><h4>📍 發生了什麼</h4><ul class="ev"><li>12/09 開盤就在進場價以下，開盤價買進（成交 246）</li><li>12/10 最低 227.5 跌破停損 235.5，停損出場</li></ul><h4>📅 每日開高低收</h4><div class="scroll"><table><tr><th>日期</th><th>開</th><th>高</th><th>低</th><th>收</th><th>漲跌</th><th>觸發</th></tr><tr><td>12/09</td><td>246</td><td>249</td><td>244</td><td>247.5</td><td><span class="bear">-0.20%</span></td><td class='hit'>成交</td></tr><tr><td>12/10</td><td>249</td><td>249.5</td><td>227.5</td><td>234</td><td><span class="bear">-5.45%</span></td><td class='hit'>破停損</td></tr></table></div></div></details><details class="stock" open><summary><div class="ring" style="--v:14;--c:#14a05a"><b style='font-size:12px'>-1.4%</b></div><div class="who"><span class="nm">材料*-KY</span><span class="id">4763</span><div class="sub">12/08 推薦・錯殺・持有中</div></div><span class="chev">›</span></summary><div class="body"><div class="mute">計畫：進場上緣 34.95・停損 32.7・目標 36.45・最長 20 天　<a href="2026-12-08.html#s4763">當天分析 →</a></div><div class="plan"><div><span class="mute">進場</span><b>34</b><span class="mute">12-09</span></div><div><span class="mute">最新收盤</span><b>33.8</b></div><div><span class="mute">報酬（已扣成本）</span><b class="bear">-1.37%</b></div><div><span class="mute">持有</span><b>2 天</b></div></div><h4>📍 發生了什麼</h4><ul class="ev"><li>12/09 開盤就在進場價以下，開盤價買進（成交 34）</li><li>12/10 收 33.8，離停損 +3.4%、離目標 -7.3%，續抱</li></ul><h4>📅 每日開高低收</h4><div class="scroll"><table><tr><th>日期</th><th>開</th><th>高</th><th>低</th><th>收</th><th>漲跌</th><th>觸發</th></tr><tr><td>12/09</td><td>34</td><td>34.3</td><td>33.55</td><td>33.8</td><td><span class="bear">-1.89%</span></td><td class='hit'>成交</td></tr><tr><td>12/10</td><td>34.4</td><td>35.3</td><td>33.8</td><td>33.8</td><td><span class="">+0.00%</span></td><td class=''></td></tr></table></div></div></details><details class="stock" open><summary><div class="ring" style="--v:2;--c:#14a05a"><b style='font-size:12px'>-0.2%</b></div><div class="who"><span class="nm">英業達</span><span class="id">2356</span><div class="sub">12/08 推薦・錯殺・持有中</div></div><span class="chev">›</span></summary><div class="body"><div class="mute">計畫：進場上緣 41.7・停損 37.2・目標 42.4・最長 5 天　<a href="2026-12-08.html#s2356">當天分析 →</a></div><div class="plan"><div><span class="mute">進場</span><b>40.95</b><span class="mute">12-09</span></div><div><span class="mute">最新收盤</span><b>41.2</b></div><div><span class="mute">報酬（已扣成本）</span><b class="bear">-0.17%</b></div><div><span class="mute">持有</span><b>2 天</b></div></div><h4>📍 發生了什麼</h4><ul class="ev"><li>12/09 開盤就在進場價以下，開盤價買進（成交 40.95）</li><li>12/10 收 41.2，離停損 +10.8%、離目標 -2.8%，續抱</li></ul><h4>📅 每日開高低收</h4><div class="scroll"><table><tr><th>日期</th><th>開</th><th>高</th><th>低</th><th>收</th><th>漲跌</th><th>觸發</th></tr><tr><td>12/09</td><td>40.95</td><td>41.25</td><td>40.35</td><td>40.35</td><td><span class="bear">-1.82%</span></td><td class='hit'>成交</td></tr><tr><td>12/10</td><td>41.45</td><td>41.8</td><td>40.85</td><td>41.2</td><td><span class="bull">+2.11%</span></td><td class=''></td></tr></table></div></div></details>
+<details class="more"><summary>📘 模擬規則<span class="chev" style="margin-left:auto">›</span></summary><div class="body mute"><ul><li>推薦隔天起 3 個交易日內，最低價跌到進場區間上緣就算成交（開盤就更低則用開盤價）；開盤直接跌破停損不進場。</li><li>進場後碰到停損就停損出場、碰到目標就停利出場；同一天兩個都碰到保守算停損；持有滿天數用收盤價出場。</li><li>報酬已扣手續費、證交稅與滑價（來回約 0.785%）。盤中走勢以每日開高低收呈現，不是逐筆成交。</li></ul></div></details>
+<p class="mute">模擬是照推薦當時的價位、用每日開高低收推算，實際成交可能不同；不是投資建議。</p></main></body></html>
